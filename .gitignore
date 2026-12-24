@@ -1,0 +1,15 @@
+# Virtual environment & Python cache
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment variables & secrets
+.env
+
+# Raw/rejected local data (keep samples if needed, ignore generated dumps)
+data/rejected/*
+!data/rejected/.gitkeep
+
+# IDE / OS files
+.DS_Store

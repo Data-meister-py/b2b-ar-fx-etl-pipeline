@@ -1,0 +1,5 @@
+record_type,document_id,counterparty_name,currency,amount,issue_date,due_date,invoice_id
+invoice,INV-1001,Caribbean Logistics SRL,DOP,125000.00,2026-12-10,2027-01-09,
+invoice,INV-1002,Nordic Industrial GmbH,EUR,8450.50,2026-12-12,2027-01-11,
+invoice,INV-1003,Azteca Parts SA de CV,MXN,94200.00,2026-12-15,2027-01-14,
+payment,PAY-5001,Caribbean Logistics SRL,DOP,61445.60,2026-12-17,,INV-1001
